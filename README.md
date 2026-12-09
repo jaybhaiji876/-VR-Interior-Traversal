@@ -1,0 +1,52 @@
+# VR Interior Traversal
+
+An immersive Virtual Reality architectural walkthrough developed using Unreal Engine 5 during my internship at Interactive Warriors.
+
+## Project Overview
+
+The project enables users to explore a realistic virtual interior through a VR headset, providing an interactive architectural visualisation experience for designers and clients.
+
+## Key Features
+
+- Controller-based VR locomotion
+- Interactive door opening and closing
+- Realistic lighting using Lumen
+- High-detail geometry using Nanite
+- Mirror reflections and transparent glass materials
+- High-quality interior textures and materials
+- Post-processing and visual enhancements
+- Performance optimisation for VR hardware
+
+## Technologies Used
+
+- Unreal Engine 5
+- Blueprint Visual Scripting
+- Virtual Reality
+- Lumen
+- Nanite
+- Physically Based Rendering (PBR)
+
+## My Contributions
+
+- Implemented interactive VR traversal mechanics.
+- Developed interactive door systems.
+- Configured lighting, reflections and materials.
+- Worked on visual fidelity and VR performance optimisation.
+
+## Project Context
+
+Developed during a three-month Virtual Reality internship at Interactive Warriors.
+
+## Developer
+
+Jay Sanjaybhai Patel
+Computer Science and Engineering
+Nirma University
+
+## Project Status
+
+Internship project developed for architectural visualisation and immersive interaction.
+
+## Intellectual Property
+
+Third-party assets and company-owned materials remain subject to their respective ownership and licensing terms.
