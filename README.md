@@ -47,6 +47,52 @@ Nirma University
 
 Internship project developed for architectural visualisation and immersive interaction.
 
+## Project Screenshots
+
+### Architectural Visualisation
+
+<p align="center">
+  <img src="Screenshot%202026-07-16%20205026.webp" width="95%" alt="Interior Environment">
+</p>
+
+*Interior environment showcasing lighting, textures, furniture and architectural materials.*
+
+<p align="center">
+  <img src="Screenshot%202026-07-16%20205116.webp" width="48%" alt="Glass Materials">
+  <img src="Screenshot%202026-07-16%20205055.webp" width="48%" alt="Mirror Reflections">
+</p>
+
+*Transparent glass materials and mirror reflections.*
+
+<p align="center">
+  <img src="Screenshot%202026-07-16%20204822.webp" width="95%" alt="Exterior Environment">
+</p>
+
+*Exterior architectural environment and VR interaction testing area.*
+
+### Interactive Systems
+
+<p align="center">
+  <img src="Screenshot%202026-07-16%20204851.webp" width="80%" alt="Interactive Door">
+</p>
+
+*Interactive door opening and closing system.*
+
+<p align="center">
+  <img src="Screenshot%202026-07-16%20204920.webp" width="95%" alt="Interaction Blueprint">
+</p>
+
+*Blueprint-based interaction logic using timelines, conditional branching and relative rotation.*
+
+### Performance Optimisation
+
+<p align="center">
+  <img src="Screenshot%202026-07-16%20205449.webp" width="40%" alt="Performance Measurement">
+</p>
+
+*Performance measurement showing an average of approximately 60 FPS during the captured test session.*
+
+
 ## Intellectual Property
 
 Third-party assets and company-owned materials remain subject to their respective ownership and licensing terms.
